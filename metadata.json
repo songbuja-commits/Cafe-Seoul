@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Seoul",
+  "description": "A minimalist, atmospheric static website for a cafe in Seoul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
